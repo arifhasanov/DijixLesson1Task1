@@ -43,9 +43,6 @@ app.Run(async (context) =>
         // Calculate the length of the input
         var length = input.Length;
 
-        // Set Content-Type so the browser treats the response as HTML
-        context.Response.ContentType = "text/html; charset=utf-8";
-
         // Write HTML response
         await context.Response.WriteAsync(
             $@"<p>Parameter: {input}</p> <p>Length: {length}</p>"
